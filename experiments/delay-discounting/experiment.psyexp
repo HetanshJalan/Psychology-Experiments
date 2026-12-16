@@ -150,7 +150,7 @@
     <LoopInitiator loopType="TrialHandler" name="trials">
       <Param name="Selected rows" updates="None" val="" valType="code"/>
       <Param name="conditions" updates="None" val="[OrderedDict([('reward_today', np.int64(11)), ('future_reward', np.int64(30)), ('delay', np.int64(7))]), OrderedDict([('reward_today', np.int64(15)), ('future_reward', np.int64(35)), ('delay', np.int64(13))]), OrderedDict([('reward_today', np.int64(27)), ('future_reward', np.int64(50)), ('delay', np.int64(21))]), OrderedDict([('reward_today', np.int64(40)), ('future_reward', np.int64(55)), ('delay', np.int64(62))]), OrderedDict([('reward_today', np.int64(49)), ('future_reward', np.int64(60)), ('delay', np.int64(89))]), OrderedDict([('reward_today', np.int64(67)), ('future_reward', np.int64(75)), ('delay', np.int64(119))]), OrderedDict([('reward_today', np.int64(78)), ('future_reward', np.int64(80)), ('delay', np.int64(162))])]" valType="str"/>
-      <Param name="conditionsFile" updates="None" val="D:/University/PSYCH EXPERIMENTS/Delay Discounting/condition file.csv" valType="file"/>
+      <Param name="conditionsFile" updates="None" val="stimuli/condition file.csv" valType="file"/>
       <Param name="endPoints" updates="None" val="[0, 1]" valType="code"/>
       <Param name="isTrials" updates="None" val="True" valType="bool"/>
       <Param name="loopType" updates="None" val="random" valType="str"/>
