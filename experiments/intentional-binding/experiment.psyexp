@@ -313,7 +313,7 @@
     <LoopInitiator loopType="TrialHandler" name="trials">
       <Param name="Selected rows" updates="None" val="" valType="code"/>
       <Param name="conditions" updates="None" val="[OrderedDict([('delay', np.float64(0.1)), ('freq', np.int64(400)), ('condition', 'unexp')]), OrderedDict([('delay', np.float64(0.4)), ('freq', np.int64(400)), ('condition', 'unexp')]), OrderedDict([('delay', np.float64(0.7)), ('freq', np.int64(400)), ('condition', 'unexp')]), OrderedDict([('delay', np.float64(0.1)), ('freq', np.int64(1000)), ('condition', 'exp')]), OrderedDict([('delay', np.float64(0.4)), ('freq', np.int64(1000)), ('condition', 'exp')]), OrderedDict([('delay', np.float64(0.7)), ('freq', np.int64(1000)), ('condition', 'exp')]), OrderedDict([('delay', np.float64(0.1)), ('freq', np.int64(1000)), ('condition', 'exp')]), OrderedDict([('delay', np.float64(0.4)), ('freq', np.int64(1000)), ('condition', 'exp')]), OrderedDict([('delay', np.float64(0.7)), ('freq', np.int64(1000)), ('condition', 'exp')]), OrderedDict([('delay', np.float64(0.1)), ('freq', np.int64(1000)), ('condition', 'exp')]), OrderedDict([('delay', np.float64(0.4)), ('freq', np.int64(1000)), ('condition', 'exp')]), OrderedDict([('delay', np.float64(0.7)), ('freq', np.int64(1000)), ('condition', 'exp')])]" valType="str"/>
-      <Param name="conditionsFile" updates="None" val="D:/University/PSYCH EXPERIMENTS/Intentional Binding/Condition file.csv" valType="file"/>
+      <Param name="conditionsFile" updates="None" val="stimuli/Condition file.csv" valType="file"/>
       <Param name="endPoints" updates="None" val="[0, 1]" valType="code"/>
       <Param name="isTrials" updates="None" val="True" valType="bool"/>
       <Param name="loopType" updates="None" val="random" valType="str"/>
